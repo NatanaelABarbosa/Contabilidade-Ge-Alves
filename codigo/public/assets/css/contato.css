@@ -1,0 +1,91 @@
+:root {
+  --dark-green: #0d4b3e;
+  --accent-green: #00a86b;
+  --whatsapp-green: #00a859;
+  --wine-red: #a30029;
+  --wine-red-hover: #850021;
+  --input-border: #999999;
+}
+
+body {
+  background-color: #f8f9fa;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.form-card {
+  border: 2px solid var(--dark-green) !important;
+  border-radius: 16px;
+  background-color: #ffffff;
+}
+
+/* titulo */
+.section-heading {
+  color: #111111;
+  font-size: 2rem;
+}
+
+.title-underline {
+  width: 50px;
+  height: 5px;
+  background-color: var(--dark-green);
+  border-radius: 4px;
+}
+
+.text-dark-green {
+  color: var(--dark-green) !important;
+}
+
+.text-accent {
+  color: var(--accent-green) !important;
+}
+
+.custom-input {
+  border: 1.5px solid var(--input-border) !important;
+  border-radius: 12px !important;
+  font-size: 0.95rem;
+  padding: 0.6rem 0.75rem;
+}
+
+.custom-input:focus {
+  border-color: var(--dark-green) !important;
+  box-shadow: 0 0 0 0.25rem rgba(13, 75, 62, 0.15) !important;
+}
+
+/* Botão Vermelho solicitar Servico */
+.btn-danger-custom {
+  background-color: var(--wine-red) !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 12px !important;
+  font-weight: 600;
+  padding: 0.8rem 1rem !important; /* Corrige a altura do botão */
+  transition: background-color 0.2s ease;
+}
+
+.btn-danger-custom:hover {
+  background-color: var(--wine-red-hover) !important;
+  color: #ffffff !important;
+}
+
+/* Botão agendar por whatsApp) */
+.btn-whatsapp-custom {
+  background-color: var(--whatsapp-green) !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 12px !important;
+  font-weight: 600;
+  padding: 0.8rem 1rem !important; /* Corrige a altura do botão */
+  transition: background-color 0.2s ease;
+}
+
+.btn-whatsapp-custom:hover {
+  background-color: #008f4c !important;
+  color: #ffffff !important;
+}
+
+/* caixa do maps */
+.map-container {
+  border: 1px solid #e0e0e0 !important;
+  border-radius: 12px;
+  background-color: #f8f9fa;
+}

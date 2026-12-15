@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('theme');
+                if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+                document.documentElement.setAttribute('data-theme', t);
+                document.documentElement.setAttribute('data-bs-theme', t);
+            } catch (e) { }
+        })();
+    </script>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/modo_escuro.css">
+    <link rel="stylesheet" href="./assets/css/stroke.css">
+    <link rel="stylesheet" href="./assets/css/swarm.css">
+    <title>HomePage - Contabilidade Gê Alves</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.css">
+    <link rel="stylesheet" href="./assets/css/BorderGlow.css" />
+    <link rel="stylesheet" href="./assets/css/GradientText.css" />
+    <link rel="stylesheet" href="./assets/css/PillNav.css" />
+    <link rel="stylesheet" href="./assets/css/pill-nav-site.css" />
+    <link rel="stylesheet" href="./assets/css/noticias.css" />
+    <link rel="stylesheet" href="assets/css/chatbot.css">
+    <link rel="stylesheet" href="./assets/css/fotos.css" />
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js" defer></script>
+    <script src="./assets/js/carrossel.js" defer></script>
+    <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" defer></script>
+    <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" defer></script>
+    <script src="https://unpkg.com/@babel/standalone@7.25.3/babel.min.js" defer></script>
+    <script type="text/babel" src="./assets/js/stroke.jsx"></script>
+    <script type="text/babel" src="./assets/js/swarm.jsx"></script>
+    <script type="text/babel" src="./assets/js/AnimatedContent.jsx"></script>
+    <script type="text/babel" src="./assets/js/animar.jsx"></script>
+    <script type="text/babel" src="./assets/js/BorderGlow.jsx"></script>
+    <script type="text/babel" src="./assets/js/border-glow-init.jsx"></script>
+    <script type="text/babel" src="./assets/js/GradientText.jsx"></script>
+    <script type="text/babel" src="./assets/js/gradient-text-init.jsx"></script>
+    <script type="text/babel" src="./assets/js/PillNav.jsx"></script>
+    <script type="text/babel" src="./assets/js/pill-nav-init.jsx"></script>
+    <script src="assets/js/noticias.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="site-header__inner">
+            <div id="pill-nav-root">
+
+                <div class="site-header__fallback">
+                    <img src="assets/images/logo.png" width="100" height="100" alt="Logo">
+                    <a href="index.html">Início</a>
+                    <a href="servicos.html">Serviços</a>
+                    <a href="sobre-mim.html">Sobre Mim</a>
+                    <a href="contatos.html">Contatos</a>
+                    <a href="faq.html">FAQ</a>
+                </div>
+            </div>
+            <div class="theme-toggle-wrapper d-flex justify-content-center align-items-center">
+                <input type="checkbox" id="themeToggle" class="theme-toggle-input">
+                <label for="themeToggle" class="theme-toggle-label" aria-label="Alternar modo escuro">
+                    <span class="toggle-ball">
+                        <i class="bi bi-sun-fill icon-sun"></i>
+                        <i class="bi bi-moon-stars-fill icon-moon"></i>
+                    </span>
+                </label>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section style="background-color: #444444;" class="py-3 px-2 mb-3 hero-com-foto">
+            <div class="hero-layout">
+                <div class="d-flex flex-column justify-items-center primary-container">
+                    <div class="text-center title">
+                        <span class="font-weight-bolder" data-gradient-text>Contabilidade sem complicações para seu
+                            negócio
+                            crescer</span>
+                        <h1 id="titulo">CONTABILIDADE GÊ ALVES</h1>
+                        <p class="text-tertiary" data-gradient-text="block">Soluções contábeis sob medida para pequenas
+                            empresas, profissionais
+                            liberais e prestadores de serviços. Gestão clara, humana e transparente</p>
+                    </div>
+                    <div
+                        class="d-inline-flex flex-wrap justify-content-center align-items-center align-items-md-none workflow">
+                        <div style="width: 33%; min-width: 200px;" class="px-3 text-center">
+                            <i style="color: #FFFFFF; font-size: 5rem;" class="bi bi-person-check"></i>
+                            <h4 style="color: #FFFFFF; ">Contate-me</h4>
+                            <p style="color: #DDDDDD;">Agende uma consultoria pelo WhatsApp ou pelo site</p>
+                        </div>
+                        <div style="width: 33%; min-width: 200px;" class="px-3 text-center">
+                            <i style="color: #FFFFFF; font-size: 5rem;" class="bi bi-file-earmark-minus"></i>
+                            <h4 style="color: #FFFFFF;">Diagnóstico</h4>
+                            <p style="color: #DDDDDD;">Analisamos seu negócio e criamos o melhor plano</p>
+                        </div>
+                        <div style="width: 33%; min-width: 200px;" class="px-3 text-center">
+                            <i style="color: #FFFFFF; font-size: 5rem;" class="bi bi-graph-up-arrow"></i>
+                            <h4 style="color: #FFFFFF;">Gestão e Relatório</h4>
+                            <p style="color: #DDDDDD;">Cuidamos de tudo e você recebe relatórios claros</p>
+                        </div>
+                    </div>
+                    <div class="mb-4 d-flex flex-wrap justify-content-center">
+                        <a href="https://wa.me/5531975159404"
+                            class="rounded-pill px-4 py-2 btn btn-green my-2 mx-1  d-inline-flex align-items-center justify-content-center gap-2 text-nowrap"
+                            target="_blank"><span>Contate-me no WhatsApp</span> <i
+                                style="font-size: 1.25em; color: #E0E0E0;" class="bi bi-whatsapp ms-1"></i></a>
+                        <a href="contatos.html"
+                            class="rounded-pill px-4 py-2 btn btn-red my-2 mx-1 d-inline-flex align-items-center justify-content-center gap-2 text-nowrap"><span>Solicite
+                                uma consultoria</span> <i style="font-size: 1.25em;"
+                                class="bi bi-arrow-right ms-1 text-white"></i></a>
+                    </div>
+                    <div>
+                        <span class="crc">Geralda Almeida | CRC: MG133811</span> <br>
+                        <span class="submsg">Atendimento humano e confidencial.</span>
+                    </div>
+                </div>
+                <div class="hero-foto" data-animated>
+                    <img src="assets/images/contadora-hero.webp"
+                        alt="Geralda Almeida, contadora, sorrindo e segurando um livro" width="694" height="1124"
+                        fetchpriority="high" decoding="async">
+                </div>
+            </div>
+        </section>
+        <section class="text-center">
+            <div>
+                <h2 class="title fs-1 mb-0">Serviços Disponíveis</h2>
+                <div class="title-bar"></div>
+            </div>
+            <p class="fs-5 w-lg-50 d-inline-block text-secondary subtitle">Procure exatamente o que você precisa.
+                Qualquer dúvida, acesse nosso <a class="inline-link" href="faq.html">FAQ</a>. Se o que você precisa não
+                está aqui, acesse nossos <a class="inline-link" href="servicos.html">SERVIÇOS</a>.</p>
+            <div class="container-fluid">
+                <div class="row px-lg-5 py-2 g-3" data-animated>
+                    <div class="col-12 col-md-4">
+                        <div class="card d-flex flex-row px-3">
+                            <i class="bi bi-info-circle fs-3 position-absolute top-0 left-0 mt-2"></i>
+                            <div class="card-body">
+                                <h5 class="card-title fs-3"> Abertura de MEI</h5>
+                                <p class="card-text fs-5">Auxílio no processo de formalização do Microempreendedor
+                                    Individual (MEI), realizando o cadastro e a abertura do CNPJ.</p>
+                                <a href="servicos.html" class="btn btn-card fs-lg-4 px-4"><span class="me-3">Ver todos
+                                        os serviços</span> <i class="bi bi-arrow-right position-absolute"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="card d-flex flex-row px-3">
+                            <i class="bi bi-info-circle fs-3 position-absolute top-0 left-0 mt-2"></i>
+                            <div class="card-body">
+                                <h5 class="card-title fs-3"> Emissão de Alvarás e Licenças</h5>
+                                <p class="card-text fs-5">Auxílio na solicitação e regularização de documentos
+                                    necessários para o funcionamento de atividades.</p>
+                                <a href="servicos.html" class="btn btn-card fs-lg-4 px-4"><span class="me-3">Ver todos
+                                        os serviços</span> <i class="bi bi-arrow-right position-absolute"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="card d-flex flex-row px-3">
+                            <i class="bi bi-info-circle fs-3 position-absolute top-0 left-0 mt-2"></i>
+                            <div class="card-body">
+                                <h5 class="card-title fs-3">Imposto de Renda da Pessoa Física (IRPF)</h5>
+                                <p class="card-text fs-5">Auxílio na elaboração e transmissão da Declaração de Imposto
+                                    de Renda da Pessoa Física.</p>
+                                <a href="servicos.html" class="btn btn-card fs-lg-4 px-4"><span class="me-3">Ver todos
+                                        os serviços</span> <i class="bi bi-arrow-right position-absolute"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="servicos.html"
+                class="btn-red btn mt-2 py-3 px-4 rounded d-inline-flex align-items-center justify-content-center">
+                <span class="me-4">Veja todos os serviços</span> <i class="bi bi-arrow-right fs-4 text-white"></i></a>
+        </section>
+
+        <section class="text-center d-flex flex-column align-items-center justify-content-center">
+            <div class="mt-3">
+                <h2 class="title fs-1 mb-0">Contabilidade Para Todos</h2>
+                <div class="title-bar"></div>
+            </div>
+            <p class="fs-5 w-lg-50 d-inline-block text-secondary subtitle">Não precisa perder tempo com burocracia
+                contábil. Deixa que eu resolvo isso para você.</p>
+            <div class="container-cards text-justify">
+                <div class="rounded default-card" data-border-glow="red">
+                    <div class="text-start mx-3 d-flex align-items-center">
+                        <i class="bi bi-shop text-light fs-1 me-2"></i>
+                        <h3 class="text-light m-0">MEI</h3>
+                    </div>
+                    <p class="text-light card-p ms-5 me-3 lh-sm">Abertura, alteração e baixa do seu CNPJ, além da
+                        emissão de guias mensais (DAS) e envio da declaração anual sem complicação.</p>
+                </div>
+                <div class="rounded default-card" data-border-glow="red">
+                    <div class="text-start mx-3 d-flex align-items-center">
+                        <i class="bi bi-person text-light fs-1 me-2"></i>
+                        <h3 class="text-light m-0">Pessoa Física</h3>
+                    </div>
+                    <p class="text-light card-p ms-5 me-3 lh-sm">Declaração do Imposto de Renda, regularização de CPF,
+                        controle de rendimentos e orientação completa para manter suas obrigações em dia.</p>
+                </div>
+                <div class="d-flex p-3 rounded accountant-card justify-content-center align-items-end"
+                    data-border-glow="red">
+                    <img class="accountant-photo" src="assets/images/contadora-tablet.webp"
+                        alt="Contadora sorrindo e apresentando algo em um tablet" width="651" height="735"
+                        loading="lazy" decoding="async">
+                </div>
+                <div class="rounded default-card" data-border-glow="red">
+                    <div class="text-start mx-3 d-flex align-items-center">
+                        <i class="bi bi-person text-light fs-1 me-2"></i>
+                        <h3 class="text-light m-0">Autônomo</h3>
+                    </div>
+                    <p class="text-light card-p ms-5 me-3 lh-sm">Organização de receitas e despesas, emissão de recibos,
+                        cálculo de Carnê-Leão e recolhimento correto de INSS para trabalhar tranquilo.</p>
+                </div>
+                <div class="rounded default-card" data-border-glow="red">
+                    <div class="text-start mx-3 d-flex align-items-center">
+                        <i class="bi bi-door-open text-light fs-1 me-2"></i>
+                        <h3 class="text-light m-0">Abertura e Acomp.</h3>
+                    </div>
+                    <p class="text-light card-p ms-5 me-3 lh-sm">Suporte completo desde o registro inicial do seu
+                        negócio até a rotina mensal, garantindo que sua empresa cresça dentro da lei.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="text-center p-3">
+            <div class="mt-3 mb-3">
+                <h2 class="title fs-1 mb-0">Veja Algumas Avaliações de Nossos Clientes</h2>
+                <div class="title-bar"></div>
+            </div>
+
+            <div class="swiper reviews-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="card h-100">
+                            <div class="card-body d-flex align-items-start flex-column">
+                                <div class="mb-3 text-start">
+                                    <h4 class="card-title">Atendimento claro e sem enrolação</h4>
+                                    <p class="card-text">Abri meu MEI com a Gê e fiquei impressionado com a paciência
+                                        dela para explicar tudo sem termos difíceis. Hoje não me preocupo mais com guias
+                                        atrasadas.</p>
+                                </div>
+                                <div class="mt-auto text-start">
+                                    <div class="text-warning mb-1" aria-label="5 de 5 estrelas">★★★★★</div>
+                                    <h5 class="mb-0">Carlos Eduardo</h5>
+                                    <time class="text-muted small" datetime="2026-10-11">11 de outubro de 2026</time>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card h-100">
+                            <div class="card-body d-flex align-items-start flex-column">
+                                <div class="mb-3 text-start">
+                                    <h4 class="card-title">Imposto de Renda resolvido rápido</h4>
+                                    <p class="card-text">Sempre tive dor de cabeça na época de declarar o IR, mas com o
+                                        acompanhamento dela foi tudo muito tranquilo, transparente e feito dentro do
+                                        prazo.</p>
+                                </div>
+                                <div class="mt-auto text-start">
+                                    <div class="text-warning mb-1" aria-label="5 de 5 estrelas">★★★★★</div>
+                                    <h5 class="mb-0">Mariana Alves</h5>
+                                    <time class="text-muted small" datetime="2026-10-18">18 de outubro de 2026</time>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card h-100">
+                            <div class="card-body d-flex align-items-start flex-column">
+                                <div class="mb-3 text-start">
+                                    <h4 class="card-title">Segurança para trabalhar como autônoma</h4>
+                                    <p class="card-text">Ela organizou todo o meu Carnê-Leão e o recolhimento do INSS.
+                                        Dá muita paz saber que estou trabalhando dentro da lei e com minhas contas em
+                                        dia.</p>
+                                </div>
+                                <div class="mt-auto text-start">
+                                    <div class="text-warning mb-1" aria-label="5 de 5 estrelas">★★★★★</div>
+                                    <h5 class="mb-0">Fernanda Costa</h5>
+                                    <time class="text-muted small" datetime="2026-10-25">25 de outubro de 2026</time>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card h-100">
+                            <div class="card-body d-flex align-items-start flex-column">
+                                <div class="mb-3 text-start">
+                                    <h4 class="card-title">Economia real nos impostos</h4>
+                                    <p class="card-text">Eu estava pagando mais imposto do que deveria por falta de
+                                        orientação. A análise tributária que ela fez para o meu comércio fez toda a
+                                        diferença no meu caixa.</p>
+                                </div>
+                                <div class="mt-auto text-start">
+                                    <div class="text-warning mb-1" aria-label="5 de 5 estrelas">★★★★★</div>
+                                    <h5 class="mb-0">Roberto Mendes</h5>
+                                    <time class="text-muted small" datetime="2026-11-02">02 de novembro de 2026</time>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card h-100">
+                            <div class="card-body d-flex align-items-start flex-column">
+                                <div class="mb-3 text-start">
+                                    <h4 class="card-title">Praticidade no dia a dia</h4>
+                                    <p class="card-text">Resolvo tudo pelo celular sem precisar sair da minha loja. O
+                                        atendimento digital é ágil e sempre que tenho alguma dúvida sou respondida na
+                                        hora.</p>
+                                </div>
+                                <div class="mt-auto text-start">
+                                    <div class="text-warning mb-1" aria-label="5 de 5 estrelas">★★★★★</div>
+                                    <h5 class="mb-0">Juliana Martins</h5>
+                                    <time class="text-muted small" datetime="2026-11-09">09 de novembro de 2026</time>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card h-100">
+                            <div class="card-body d-flex align-items-start flex-column">
+                                <div class="mb-3 text-start">
+                                    <h4 class="card-title">Regularizei meu CPF sem estresse</h4>
+                                    <p class="card-text">Estava com pendências antigas na Receita Federal e não sabia
+                                        por onde começar. A Gê cuidou de todo o processo e resolveu meu problema muito
+                                        rápido.</p>
+                                </div>
+                                <div class="mt-auto text-start">
+                                    <div class="text-warning mb-1" aria-label="5 de 5 estrelas">★★★★★</div>
+                                    <h5 class="mb-0">Tiago Nogueira</h5>
+                                    <time class="text-muted small" datetime="2026-11-16">16 de novembro de 2026</time>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card h-100">
+                            <div class="card-body d-flex align-items-start flex-column">
+                                <div class="mb-3 text-start">
+                                    <h4 class="card-title">Atendimento humano de verdade</h4>
+                                    <p class="card-text">Você sente que não é apenas mais um número. Ela realmente
+                                        entende a rotina de quem empreende e acompanha o crescimento do negócio de
+                                        perto.</p>
+                                </div>
+                                <div class="mt-auto text-start">
+                                    <div class="text-warning mb-1" aria-label="5 de 5 estrelas">★★★★★</div>
+                                    <h5 class="mb-0">Patrícia Lima</h5>
+                                    <time class="text-muted small" datetime="2026-11-23">23 de novembro de 2026</time>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reviews-pagination"></div>
+
+                <div class="btn border-0 swiper-button-prev d-none d-sm-inline-block" id="prevBtn"></div>
+                <div class="btn border-0 swiper-button-next d-none d-sm-inline-block" id="nextBtn"></div>
+            </div>
+
+            <div class="reviews-pagination mt-3"></div>
+
+        </section>
+        <section id="cta-swarm" class="cta-swarm text-center bg-dark">
+            <div>
+                <h2 class="title fs-1 mb-0 text-white">Agora Escolha Seu Método Favorito</h2>
+                <div class="title-bar"></div>
+            </div>
+            <p class="fs-5 w-lg-50 d-inline-block text-light subtitle">Escolha seu método preferido para resolver
+                seu problema contábil. Qualquer dúvida, acesse nossa página de <a class="inline-link"
+                    href="faq.html">perguntas frequentes</a>.</p>
+
+            <div class="d-flex flex-wrap justify-content-center">
+                <a class="btn-green btn m-2 py-3 px-4 px-md-5 rounded d-flex align-items-center justify-content-center text-nowrap"
+                    href="https://wa.me/5531975159404" target="_blank"> <span class="me-4 text-white">Falar no
+                        WhatsApp AGORA</span> <i class="bi bi-whatsapp fs-4 text-white"></i></a>
+                <a href="contatos.html"
+                    class="btn-red btn m-2 py-3 px-4 px-md-5 rounded d-flex align-items-center justify-content-center text-nowrap">
+                    <span class="me-4 text-white">Solicitar serviço pelo site</span> <i
+                        class="bi bi-arrow-right fs-4 text-white"></i></a>
+            </div>
+        </section>
+        <section id="noticias" class="text-center py-3">
+            <div>
+                <h2 class="title fs-1 mb-0">Noticias Contábeis Recentes</h2>
+                <div class="title-bar"></div>
+            </div>
+
+            <ul id="noticias-lista" class="noticias-lista">
+
+            </ul>
+        </section>
+    </main>
+    <footer class="custom-footer text-white py-4 py-md-5">
+        <div class="container">
+            <div class="row text-center text-md-start gy-4">
+
+                <!-- col 1: marca e info -->
+                <div class="col-12 col-md-4">
+                    <h3 class="brand-title mb-2">
+                        <span class="text-accent">Contabilidade</span> Gê Alves
+                    </h3>
+                    <p class="mb-1 text-light-custom">Geralda A A Almeida</p>
+                    <p class="mb-2 text-light-custom">CRC: MG133811</p>
+                    <p class="mb-0">
+                        <a href="https://contgealves.com" target="_blank" class="footer-link fst-italic">
+                            contgealves.com
+                        </a>
+                    </p>
+                </div>
+
+                <!-- col 2: serviços (preenchido pelo servicos.js a partir do db.json) -->
+                <div class="col-12 col-md-4">
+                    <h4 class="section-title text-accent mb-2">Serviços Oferecidos</h4>
+                    <ul class="list-unstyled custom-bullets m-0 p-0 d-inline-block text-start" data-servicos-rodape>
+                        <li>Imposto de Renda de Pessoa Física</li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Contato -->
+                <div class="col-12 col-md-4">
+                    <h4 class="section-title text-accent mb-2">Contato & Atendimento</h4>
+                    <ul class="list-unstyled custom-bullets m-0 p-0 d-inline-block text-start">
+                        <li>Whatsapp Business</li>
+                        <li>Email: <a href="mailto:contgealves@gmail.com" class="footer-link">contgealves@gmail.com</a>
+                        </li>
+                        <li>Atendimento: seg a sex, 10h as 18h</li>
+                        <li>Serviços on-line para todo o país</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="row mt-4 pt-3">
+                <div class="col-12 text-center text-md-end">
+                    <small class="copyright-text">
+                        &copy; 2026 Contabilidade Gê Alves. Todos os direitos reservados.
+                    </small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <button id="chatbot-btn" type="button" aria-label="Abrir Chatbot">
+        <span>💬</span>
+    </button>
+
+    <div id="chatbot-box" class="chatbot-hidden">
+        <div class="chatbot-header">
+            <span>Contabilidade GÊ ALVES — Assistente</span>
+            <button id="chatbot-close" type="button">&times;</button>
+        </div>
+        <div id="chatbot-messages">
+            <div class="msg bot">Olá! Sou o assistente virtual da Contabilidade GÊ ALVES. Como posso ajudar com
+                contabilidade ou com nosso site hoje?</div>
+        </div>
+        <div class="chatbot-input-area">
+            <input type="text" id="chatbot-input" placeholder="Digite sua dúvida..." />
+            <button id="chatbot-send" type="button">Enviar</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="assets/js/tema_modo_escuro.js"></script>
+    <script src="assets/js/chatbot.js"></script>
+    <script src="assets/js/servicos.js"></script>
+</body>
+
+</html>

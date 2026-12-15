@@ -1,0 +1,24 @@
+cff-version: 1.0.1
+message: Please cite this software using these metadata.
+title: Contabilidade GE Alves - Sistema de gestão contábil
+abstract: Sistema desenvolvido para apoiar a gestão de atividades contábeis da GE Alves, centralizando informações e processos relacionados à rotina do escritório. A solução busca organizar dados, facilitar o acompanhamento das atividades e contribuir para maior eficiência na gestão dos processos contábeis.
+authors:
+  - family-names: Castro Parma
+    given-names: Henrique
+  - family-names: Leandro Alves Barbosa
+    given-names: Natanael
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: Carneiro Aramuni
+    given-names: João Paulo
+keywords:
+  - contabilidade
+  - gestão contábil
+  - processos contábeis
+  - gestão empresarial
+  - sistema de informação
+  - automação
+repository-code: https://github.com/ICEI-PUC-Minas-CC-TI/pmg-cc-2026-2-ti2-6288100-pmg-cc-2026-2-6288100-G2-Contabilidade-GE-ALVES.git
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-02-27

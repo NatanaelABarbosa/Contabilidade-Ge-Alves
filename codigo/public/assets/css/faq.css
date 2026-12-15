@@ -1,0 +1,22 @@
+/* assets/css/faq.css */
+.faq-pagina {
+    max-width: 860px;
+    margin-inline: auto;
+    padding: 1.5rem 1rem 3rem;
+}
+
+.faq-grupo + .faq-grupo {
+    margin-top: 2rem;
+}
+
+.faq-grupo__titulo {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+}
+
+@media (max-width: 575.98px) {
+    .faq-grupo__titulo {
+        font-size: 1.05rem;
+    }
+}

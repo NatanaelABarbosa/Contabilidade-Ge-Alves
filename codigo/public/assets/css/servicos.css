@@ -1,0 +1,137 @@
+/* ---------- Botão principal do site (vinho), igual ao da imagem ---------- */
+:root {
+    --cor-solicitar: #8c0022;
+    --cor-solicitar-hover: #6f001b;
+}
+
+.btn-solicitar-site {
+    background: var(--cor-solicitar);
+    border: 1px solid var(--cor-solicitar);
+    color: #fff;
+    font-weight: 700;
+    border-radius: 0.75rem;
+    padding: 0.65rem 1rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btn-solicitar-site:hover,
+.btn-solicitar-site:focus-visible {
+    background: var(--cor-solicitar-hover);
+    border-color: var(--cor-solicitar-hover);
+    color: #fff;
+}
+
+.btn-solicitar-site .bi {
+    transition: transform 0.2s ease;
+}
+
+.btn-solicitar-site:hover .bi {
+    transform: translateX(3px);
+}
+
+/* ---------- Offcanvas: largura responsiva ---------- */
+.offcanvas.offcanvas-end {
+    --bs-offcanvas-width: min(420px, 92vw);
+}
+
+/* ---------- Dúvidas frequentes com fundo mais escuro ---------- */
+.servico-faq {
+    background: rgba(0, 0, 0, 0.07);
+    border-radius: 0.75rem;
+    padding: 1rem;
+}
+
+[data-bs-theme="dark"] .servico-faq,
+[data-theme="dark"] .servico-faq {
+    background: rgba(0, 0, 0, 0.4);
+}
+
+/* ---------- Botões do offcanvas (menores) ---------- */
+.offcanvas-acoes {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+    padding-bottom: env(safe-area-inset-bottom, 0);
+}
+
+.offcanvas-acoes .btn {
+    font-size: 0.9rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.6rem;
+    width: 100%;
+}
+
+.offcanvas-acoes__whats {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-weight: 700;
+}
+
+.offcanvas-acoes__ou {
+    text-align: center;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+@media (max-width: 575.98px) {
+    .offcanvas-body {
+        padding: 1rem;
+    }
+
+    .offcanvas-acoes .btn {
+        font-size: 0.85rem;
+        padding: 0.45rem 0.6rem;
+    }
+
+    .servico-faq {
+        padding: 0.8rem;
+    }
+}
+
+.faq-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.faq-item + .faq-item {
+    padding-top: 0.9rem;
+    border-top: 1px solid var(--bs-border-color);
+}
+
+.faq-pergunta {
+    font-size: 0.92rem;
+    font-weight: 700;
+    line-height: 1.4;
+    margin: 0 0 0.3rem;
+}
+
+.faq-resposta {
+    font-size: 0.88rem;
+    line-height: 1.5;
+    margin: 0;
+    opacity: 0.85;
+}
+
+.offcanvas-acoes .offcanvas-acoes__whats {
+    background: #00a95c;
+    border: 1px solid #00a95c;
+    color: #fff;
+}
+
+.offcanvas-acoes .offcanvas-acoes__whats:hover,
+.offcanvas-acoes .offcanvas-acoes__whats:focus-visible,
+.offcanvas-acoes .offcanvas-acoes__whats:active {
+    background: #008f4d;
+    border-color: #008f4d;
+    color: #fff;
+}

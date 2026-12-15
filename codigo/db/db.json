@@ -1,0 +1,257 @@
+{
+  "servicos": [
+    {
+      "id": "abertura-mei",
+      "titulo": "Abertura de MEI",
+      "descricao": "Auxílio no processo de formalização do Microempreendedor Individual (MEI), realizando o cadastro e a abertura do CNPJ. O objetivo é permitir que o empreendedor inicie suas atividades de maneira regularizada, com orientação sobre suas obrigações e responsabilidades.",
+      "incluso": [
+        "Realização do cadastro do MEI.",
+        "Emissão do comprovante de inscrição e situação cadastral do CNPJ.",
+        "Orientação sobre as atividades permitidas para MEI.",
+        "Orientação sobre as obrigações mensais e anuais.",
+        "Informações sobre o pagamento do DAS.",
+        "Orientação inicial sobre os limites de faturamento e as regras do MEI."
+      ],
+      "itensNecessarios": [
+        "CPF.",
+        "Documento de identidade com foto.",
+        "Conta Gov.br.",
+        "Título de eleitor ou recibo da última declaração do Imposto de Renda, quando solicitado pelo sistema.",
+        "Endereço residencial.",
+        "Endereço onde a atividade será exercida.",
+        "Telefone e e-mail.",
+        "Informações sobre a atividade que será realizada."
+      ],
+      "duvidasFrequentes": [
+        {
+          "pergunta": "Posso ter carteira assinada e também ser MEI?",
+          "resposta": "Sim. É possível trabalhar com carteira assinada e ter um MEI simultaneamente, desde que sejam respeitadas as regras de formalização."
+        },
+        {
+          "pergunta": "Preciso pagar para abrir um MEI?",
+          "resposta": "A formalização do MEI pelo Portal do Empreendedor é gratuita. Após a abertura, existem obrigações mensais, como o pagamento do DAS."
+        }
+      ]
+    },
+    {
+      "id": "alvaras-licencas",
+      "titulo": "Emissão de Alvarás e Licenças",
+      "descricao": "Auxílio na solicitação e regularização de documentos necessários para o funcionamento de determinadas atividades comerciais e empresariais, incluindo alvará de funcionamento e licença sanitária, conforme as exigências do município e dos órgãos responsáveis.",
+      "incluso": [
+        "Orientação sobre os documentos exigidos para a atividade.",
+        "Verificação das necessidades de licenciamento.",
+        "Auxílio no preenchimento das solicitações.",
+        "Orientação sobre os procedimentos junto aos órgãos responsáveis.",
+        "Acompanhamento das etapas do processo, conforme o serviço contratado."
+      ],
+      "itensNecessarios": [
+        "CNPJ.",
+        "CPF do responsável.",
+        "Documento de identidade.",
+        "Comprovante de endereço do estabelecimento.",
+        "Inscrição municipal, quando aplicável.",
+        "Informações sobre a atividade exercida.",
+        "Documentos do imóvel, quando solicitados.",
+        "Outros documentos específicos exigidos pela prefeitura ou pelo órgão responsável."
+      ],
+      "duvidasFrequentes": [
+        {
+          "pergunta": "Toda empresa precisa de alvará de funcionamento?",
+          "resposta": "Não necessariamente. A exigência depende da atividade exercida, do grau de risco e das regras do município."
+        },
+        {
+          "pergunta": "Toda atividade precisa de licença sanitária?",
+          "resposta": "Não. A licença sanitária é exigida principalmente para atividades que possam representar riscos à saúde, conforme as normas da vigilância sanitária."
+        }
+      ]
+    },
+    {
+      "id": "encerramento-mei",
+      "titulo": "Encerramento de MEI",
+      "descricao": "Realização do procedimento de baixa do Microempreendedor Individual, auxiliando o empreendedor que deseja encerrar suas atividades e cancelar seu CNPJ MEI de maneira regularizada.",
+      "incluso": [
+        "Solicitação da baixa do CNPJ MEI.",
+        "Emissão do comprovante de baixa.",
+        "Orientação sobre obrigações pendentes.",
+        "Orientação sobre a declaração anual de encerramento, quando aplicável.",
+        "Verificação de possíveis pendências relacionadas ao MEI."
+      ],
+      "itensNecessarios": [
+        "CNPJ do MEI.",
+        "CPF do titular.",
+        "Conta Gov.br.",
+        "Dados de acesso necessários para realizar o procedimento.",
+        "Informações sobre a situação atual do MEI."
+      ],
+      "duvidasFrequentes": [
+        {
+          "pergunta": "Posso encerrar meu MEI mesmo tendo dívidas?",
+          "resposta": "Sim. É possível solicitar a baixa mesmo com débitos pendentes, mas as dívidas continuam vinculadas ao responsável e precisam ser regularizadas."
+        },
+        {
+          "pergunta": "Depois de encerrar o MEI, preciso fazer alguma declaração?",
+          "resposta": "Sim. É necessário entregar a declaração anual de extinção, informando o faturamento até a data do encerramento."
+        }
+      ]
+    },
+    {
+      "id": "dasn-simei",
+      "titulo": "Declaração Anual do MEI (DASN-SIMEI)",
+      "descricao": "Elaboração e transmissão da Declaração Anual do Simples Nacional do Microempreendedor Individual (DASN-SIMEI), informando à Receita Federal o faturamento bruto obtido pelo MEI durante o ano anterior.",
+      "incluso": [
+        "Levantamento das informações de faturamento.",
+        "Organização dos valores recebidos.",
+        "Preenchimento da declaração anual.",
+        "Transmissão da declaração à Receita Federal.",
+        "Emissão do recibo de entrega.",
+        "Orientação sobre eventuais pendências identificadas durante o processo."
+      ],
+      "itensNecessarios": [
+        "CNPJ do MEI.",
+        "CPF do titular.",
+        "Relatório de receitas brutas do ano.",
+        "Informações sobre o faturamento mensal.",
+        "Informações sobre a existência de funcionário, caso tenha tido."
+      ],
+      "duvidasFrequentes": [
+        {
+          "pergunta": "Preciso declarar mesmo que não tenha faturado nada?",
+          "resposta": "Sim. A declaração anual é obrigatória mesmo quando o MEI não teve faturamento durante o ano."
+        },
+        {
+          "pergunta": "O que acontece se eu entregar a declaração atrasada?",
+          "resposta": "Pode ser aplicada uma multa por atraso na entrega. Quanto antes a declaração for transmitida, melhor."
+        }
+      ]
+    },
+    {
+      "id": "irpf",
+      "titulo": "Declaração de Imposto de Renda da Pessoa Física (IRPF)",
+      "descricao": "Auxílio na elaboração e transmissão da Declaração de Imposto de Renda da Pessoa Física, organizando os rendimentos, bens, direitos e demais informações necessárias para o cumprimento das obrigações com a Receita Federal.",
+      "incluso": [
+        "Análise das informações e documentos fornecidos.",
+        "Organização dos rendimentos tributáveis e isentos.",
+        "Preenchimento da declaração.",
+        "Inclusão de bens, direitos e dívidas, quando aplicável.",
+        "Verificação de deduções permitidas.",
+        "Transmissão da declaração à Receita Federal.",
+        "Entrega do recibo de transmissão.",
+        "Orientação sobre possíveis pendências e inconsistências."
+      ],
+      "itensNecessarios": [
+        "CPF do titular e dos dependentes, quando houver.",
+        "Documento de identidade.",
+        "Comprovantes de rendimentos.",
+        "Informes bancários e de investimentos.",
+        "Comprovantes de despesas médicas, quando aplicáveis.",
+        "Comprovantes de despesas com educação, quando aplicáveis.",
+        "Informações sobre bens, imóveis e veículos.",
+        "Declaração do ano anterior, caso exista.",
+        "Outros documentos conforme a situação do contribuinte."
+      ],
+      "duvidasFrequentes": [
+        {
+          "pergunta": "Quem é obrigado a declarar Imposto de Renda?",
+          "resposta": "A obrigatoriedade depende dos critérios estabelecidos pela Receita Federal para cada ano, como rendimentos, patrimônio e operações realizadas."
+        },
+        {
+          "pergunta": "Quem é MEI também precisa declarar Imposto de Renda de Pessoa Física?",
+          "resposta": "Depende. A declaração do MEI e a declaração da pessoa física são obrigações diferentes. O empreendedor pode precisar entregar ambas, conforme seus rendimentos e demais critérios legais."
+        }
+      ]
+    },
+    {
+      "id": "regularizacao-dividas",
+      "titulo": "Negociação e Regularização de Dívidas",
+      "descricao": "Auxílio na consulta, identificação e regularização de débitos vinculados ao MEI ou à pessoa física, incluindo débitos inscritos na Dívida Ativa da União. O serviço busca orientar o contribuinte sobre as possibilidades de pagamento, parcelamento e negociação disponíveis.",
+      "incluso": [
+        "Consulta e identificação de débitos.",
+        "Verificação da situação das pendências.",
+        "Orientação sobre as alternativas de regularização.",
+        "Auxílio na solicitação de parcelamentos.",
+        "Orientação sobre negociações disponíveis na Receita Federal e na Procuradoria-Geral da Fazenda Nacional (PGFN).",
+        "Emissão de documentos relacionados à negociação, quando aplicável.",
+        "Orientação sobre o acompanhamento dos pagamentos."
+      ],
+      "itensNecessarios": [
+        "CPF do titular.",
+        "CNPJ, quando a dívida estiver vinculada a uma empresa.",
+        "Conta Gov.br.",
+        "Informações sobre os débitos, caso disponíveis.",
+        "Dados de acesso aos sistemas necessários."
+      ],
+      "duvidasFrequentes": [
+        {
+          "pergunta": "Posso negociar uma dívida que já está na Dívida Ativa?",
+          "resposta": "Sim. Existem modalidades de negociação e parcelamento pela Procuradoria-Geral da Fazenda Nacional (PGFN), conforme as condições disponíveis para cada débito."
+        },
+        {
+          "pergunta": "O que acontece se eu deixar de pagar as parcelas do acordo?",
+          "resposta": "O acordo pode ser rescindido, fazendo com que a dívida volte a ser cobrada conforme as regras aplicáveis."
+        }
+      ]
+    },
+    {
+      "id": "emissao-guias",
+      "titulo": "Emissão de Guias",
+      "descricao": "Auxílio na emissão de guias de pagamento relacionadas às obrigações tributárias e fiscais, facilitando o acesso aos documentos necessários para que o contribuinte mantenha seus pagamentos em dia.",
+      "incluso": [
+        "Consulta das obrigações de pagamento.",
+        "Emissão de guias DAS do MEI.",
+        "Emissão de guias relacionadas a parcelamentos, quando aplicável.",
+        "Emissão de documentos de arrecadação disponíveis nos sistemas competentes.",
+        "Orientação sobre vencimentos e formas de pagamento."
+      ],
+      "itensNecessarios": [
+        "CPF do titular.",
+        "CNPJ, quando aplicável.",
+        "Conta Gov.br ou dados de acesso necessários.",
+        "Informações sobre o tipo de guia desejada.",
+        "Competência ou período de referência, quando aplicável."
+      ],
+      "duvidasFrequentes": [
+        {
+          "pergunta": "Posso emitir uma guia DAS vencida?",
+          "resposta": "Sim. É possível gerar uma nova guia com os valores atualizados, incluindo os acréscimos legais por atraso."
+        },
+        {
+          "pergunta": "Como faço para emitir as guias do MEI?",
+          "resposta": "As guias podem ser emitidas pelo sistema oficial do PGMEI, utilizando o CNPJ do empreendedor."
+        }
+      ]
+    },
+    {
+      "id": "assessoria-mei",
+      "titulo": "Assessoria e Orientação para MEI",
+      "descricao": "Orientação ao Microempreendedor Individual sobre suas responsabilidades, obrigações e procedimentos necessários para manter o negócio regularizado. O serviço busca esclarecer dúvidas e auxiliar o empreendedor na organização de sua atividade.",
+      "incluso": [
+        "Orientação sobre as obrigações do MEI.",
+        "Esclarecimentos sobre o pagamento mensal do DAS.",
+        "Orientação sobre o limite de faturamento.",
+        "Informações sobre atividades permitidas.",
+        "Orientação sobre contratação de funcionário.",
+        "Esclarecimentos sobre emissão de notas fiscais.",
+        "Orientação sobre declarações obrigatórias.",
+        "Análise inicial de dúvidas relacionadas à situação cadastral do MEI."
+      ],
+      "itensNecessarios": [
+        "CPF do titular.",
+        "CNPJ do MEI, caso já esteja aberto.",
+        "Conta Gov.br, quando necessária.",
+        "Informações sobre a atividade exercida.",
+        "Descrição das dúvidas ou necessidades do empreendedor."
+      ],
+      "duvidasFrequentes": [
+        {
+          "pergunta": "O MEI precisa emitir nota fiscal?",
+          "resposta": "Em geral, o MEI é obrigado a emitir nota fiscal quando presta serviços ou vende produtos para pessoas jurídicas. Para pessoas físicas, a emissão costuma ser dispensada, salvo quando solicitada ou exigida em situações específicas."
+        },
+        {
+          "pergunta": "O que acontece se eu ultrapassar o limite de faturamento do MEI?",
+          "resposta": "Dependendo do valor ultrapassado, pode ser necessário realizar o desenquadramento do MEI e passar para outra categoria empresarial, além de recolher eventuais diferenças tributárias."
+        }
+      ]
+    }
+  ],
+  "emails": []
+}

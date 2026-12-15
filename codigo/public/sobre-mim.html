@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', t);
+        document.documentElement.setAttribute('data-bs-theme', t);
+      } catch (e) { }
+    })();
+  </script>
+  <title>Sobre mim - Contabilidade Gê Alves</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="./assets/css/style.css" />
+  <link rel="stylesheet" href="./assets/css/sobre_mim.css" />
+  <link rel="stylesheet" href="./assets/css/modo_escuro.css" />
+  <link rel="stylesheet" href="./assets/css/LogoLoop.css" />
+  <link rel="stylesheet" href="./assets/css/BorderGlow.css" />
+  <link rel="stylesheet" href="./assets/css/PillNav.css" />
+  <link rel="stylesheet" href="./assets/css/pill-nav-site.css" />
+  <link rel="stylesheet" href="assets/css/chatbot.css">
+  <link rel="stylesheet" href="./assets/css/fotos.css" />
+
+  <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" defer></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/@babel/standalone@7.25.3/babel.min.js" defer></script>
+  <script type="text/babel" src="./assets/js/AnimatedContent.jsx"></script>
+  <script type="text/babel" src="./assets/js/animar.jsx"></script>
+  <script type="text/babel" src="./assets/js/LogoLoop.jsx"></script>
+  <script type="text/babel" src="./assets/js/social-loop.jsx"></script>
+  <script type="text/babel" src="./assets/js/BorderGlow.jsx"></script>
+  <script type="text/babel" src="./assets/js/border-glow-init.jsx"></script>
+  <script type="text/babel" src="./assets/js/PillNav.jsx"></script>
+  <script type="text/babel" src="./assets/js/pill-nav-init.jsx"></script>
+  <script src="./assets/js/tema_modo_escuro.js"></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <div id="pill-nav-root">
+
+        <div class="site-header__fallback">
+          <img src="assets/images/logo.png" alt="Logo">
+          <a href="index.html">Início</a>
+          <a href="servicos.html">Serviços</a>
+          <a href="sobre-mim.html">Sobre Mim</a>
+          <a href="contatos.html">Contatos</a>
+          <a href="faq.html">FAQ</a>
+        </div>
+      </div>
+      <div class="theme-toggle-wrapper d-flex justify-content-center align-items-center">
+        <input type="checkbox" id="themeToggle" class="theme-toggle-input">
+        <label for="themeToggle" class="theme-toggle-label" aria-label="Alternar modo escuro">
+          <span class="toggle-ball">
+            <i class="bi bi-sun-fill icon-sun"></i>
+            <i class="bi bi-moon-stars-fill icon-moon"></i>
+          </span>
+        </label>
+      </div>
+    </div>
+  </header>
+  <main class="container py-5">
+
+    <section class="about-section mb-5 pb-4">
+      <div class="text-center">
+        <h2 class="title fs-1 mb-0">Sobre Mim</h2>
+        <div class="title-bar"></div>
+      </div>
+
+      <div class="row align-items-center justify-content-center g-4">
+        <div class="col-12 col-md-4 text-center">
+          <div class="profile-img-wrapper mb-3 mx-auto">
+            <img src="./assets/images/foto-perfil.webp" alt="Foto de Geralda Almeida"
+              class="img-fluid rounded-4 profile-img" width="600" height="600" decoding="async">
+          </div>
+          <h3 class="fw-bold fs-4 mb-2">
+            Olá! Pode me chamar de <span class="text-accent">Gê</span>
+          </h3>
+
+          <div class="social-icons d-flex justify-content-center gap-3 mt-3">
+            <a href="https://www.facebook.com/share/19F5q8reai/" aria-label="Facebook"><i class="bi bi-facebook fs-3 text-dark"></i></a>
+            <a href="https://www.instagram.com/contabilidade_ge_alves?utm_source=qr&lqvp=d2NvamhrMTRlaHNj" aria-label="Instagram"><i class="bi bi-instagram fs-3 text-dark"></i></a>
+            <a href="https://x.com/GeAlvesAlmeida" aria-label="X / Twitter"><i class="bi bi-twitter-x fs-3 text-dark"></i></a>
+            <a href="https://www.tiktok.com/@contabilidadegealves" aria-label="TikTok"><i class="bi bi-tiktok fs-3 text-dark"></i></a>
+          </div>
+        </div>
+
+        <div class="col-md-1 d-none d-md-flex justify-content-center">
+          <div class="vertical-divider"></div>
+        </div>
+
+        <div class="col-12 col-md-7">
+          <div>
+
+            <p class="about-text text-secondary mb-0" style="text-indent: 2rem;">
+              Minha história começou na zona rural de Ferros, em Minas Gerais, onde nasci em 1976. Até os 18 anos, minha
+              rotina foi no campo, trabalhando com meus pais. Naquela época, as oportunidades de estudo eram poucas, mas
+              a vontade de crescer sempre esteve comigo.
+            </p>
+
+            <p class="about-text text-secondary mb-0" style="text-indent: 2rem;">
+              Assim que atingi a maioridade, consegui concluir meus estudos e trabalhei como empregada doméstica. Mais
+              tarde, mudei-me para Santa Luzia, onde empreendi ao lado do meu então marido e fundamos a "Sorveteria
+              Sandra". Mesmo após o fim do casamento, segui firme trabalhando no ramo de sorveterias e foi nesse período
+              de recomeços que decidi dar um passo ousado: ingressar na faculdade de Ciências Contábeis.
+            </p>
+
+            <p class="about-text text-secondary mb-4" style="text-indent: 2rem;">
+              Com muita luta, dedicação e noites de estudo, conquistei meu diploma e fui aprovada no Exame de
+              Suficiência do Conselho Federal de Contabilidade (CRC). Hoje, trago para a minha atuação profissional toda
+              a garra, a ética e a experiência de quem conhece na prática o valor do trabalho duro e os desafios de
+              empreender.
+            </p>
+          </div>
+          <!-- card dados pessoais -->
+          <div class="info-card p-3 p-md-4 rounded-3" data-border-glow="green">
+            <div class="row g-3">
+              <div class="col-6">
+                <strong>Nome:</strong> Geralda Almeida
+              </div>
+              <div class="col-6">
+                <strong>Telefone:</strong> 31 99999-9999
+              </div>
+              <div class="col-6">
+                <strong>Nascimento:</strong> 28/10/1976
+              </div>
+              <div class="col-6">
+                <strong>Formação:</strong> Ciências Contábeis
+              </div>
+              <div class="col-6">
+                <strong>Cidade:</strong> Santa Luzia - MG
+              </div>
+              <div class="col-6">
+                <strong>CRC:</strong> MG133811
+              </div>
+              <div class="col-6">
+                <strong>Atendimento:</strong> Online
+              </div>
+              <div class="col-6">
+                <strong>Horário:</strong> 8h às 18h
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- diferenciais-->
+    <section class="differentials-section pt-4">
+      <!-- título da Seção -->
+      <div class="text-center mb-5">
+        <h2 class="section-heading">Diferenciais</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="row g-4" data-animated>
+        <div class="col-12 col-md-6">
+          <div class="differential-card p-4 rounded-3 h-100" data-border-glow="green">
+            <div class="d-flex align-items-center mb-3">
+              <div class="icon-box me-3">
+                <i class="bi bi-bullseye fs-2 text-dark"></i>
+              </div>
+              <h4 class="fw-bold fs-5 mb-0">Atendimento Personalizado</h4>
+            </div>
+            <p class="text-secondary small mb-0">
+              Cada negócio possui uma realidade única e merece atenção dedicada. Acompanho de perto a rotina da sua empresa para oferecer suporte próximo, humano e soluções sob medida para o seu momento atual.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6">
+          <div class="differential-card p-4 rounded-3 h-100" data-border-glow="green">
+            <div class="d-flex align-items-center mb-3">
+              <div class="icon-box me-3">
+                <i class="bi bi-lightning-charge fs-2 text-dark"></i>
+              </div>
+              <h4 class="fw-bold fs-5 mb-0">Contabilidade Digital</h4>
+            </div>
+            <p class="text-secondary small mb-0">
+              Resolva toda a burocracia sem sair de casa ou do seu escritório. Utilizamos ferramentas modernas para agilizar o envio de documentos, emissão de guias e acompanhamento financeiro com total segurança.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6">
+          <div class="differential-card p-4 rounded-3 h-100" data-border-glow="green">
+            <div class="d-flex align-items-center mb-3">
+              <div class="icon-box me-3">
+                <i class="bi bi-graph-up-arrow fs-2 text-dark"></i>
+              </div>
+              <h4 class="fw-bold fs-5 mb-0">Economia Tributária</h4>
+            </div>
+            <p class="text-secondary small mb-0">
+              Analisamos detalhadamente o enquadramento do seu negócio para evitar que você pague impostos desnecessários. Identificamos as melhores oportunidades legais para reduzir custos e aumentar sua margem de lucro.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6">
+          <div class="differential-card p-4 rounded-3 h-100" data-border-glow="green">
+            <div class="d-flex align-items-center mb-3">
+              <div class="icon-box me-3">
+                <i class="bi bi-person-check fs-2 text-dark"></i>
+              </div>
+              <h4 class="fw-bold fs-5 mb-0">Linguagem Simples</h4>
+            </div>
+            <p class="text-secondary small mb-0">
+              Esqueça os termos técnicos complicados e difíceis de entender. Explicamos cada obrigação, imposto e relatório financeiro de forma clara e direta para que você tenha total controle das suas decisões.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <footer class="custom-footer text-white py-4 py-md-5">
+    <div class="container">
+      <div class="row text-center text-md-start gy-4">
+
+        <!-- col 1: marca e info -->
+        <div class="col-12 col-md-4">
+          <h3 class="brand-title mb-2">
+            <span class="text-accent">Contabilidade</span> Gê Alves
+          </h3>
+          <p class="mb-1 text-light-custom">Geralda A A Almeida</p>
+          <p class="mb-2 text-light-custom">CRC: MG133811</p>
+          <p class="mb-0">
+            <a href="https://contgealves.com" target="_blank" class="footer-link fst-italic">
+              contgealves.com
+            </a>
+          </p>
+        </div>
+
+        <!-- col 2: serviços (preenchido pelo servicos.js a partir do db.json) -->
+        <div class="col-12 col-md-4">
+          <h4 class="section-title text-accent mb-2">Serviços Oferecidos</h4>
+          <ul class="list-unstyled custom-bullets m-0 p-0 d-inline-block text-start" data-servicos-rodape>
+            <li>Imposto de Renda de Pessoa Física</li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Contato -->
+        <div class="col-12 col-md-4">
+          <h4 class="section-title text-accent mb-2">Contato & Atendimento</h4>
+          <ul class="list-unstyled custom-bullets m-0 p-0 d-inline-block text-start">
+            <li>Whatsapp Business</li>
+            <li>Email: <a href="mailto:contgealves@gmail.com" class="footer-link">contgealves@gmail.com</a></li>
+            <li>Atendimento: seg a sex, 10h as 18h</li>
+            <li>Serviços on-line para todo o país</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="row mt-4 pt-3">
+        <div class="col-12 text-center text-md-end">
+          <small class="copyright-text">
+            &copy; 2026 Contabilidade Gê Alves. Todos os direitos reservados.
+          </small>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <button id="chatbot-btn" type="button" aria-label="Abrir Chatbot">
+    <span>💬</span>
+  </button>
+
+  <div id="chatbot-box" class="chatbot-hidden">
+    <div class="chatbot-header">
+      <span>Contabilidade GÊ ALVES — Assistente</span>
+      <button id="chatbot-close" type="button">&times;</button>
+    </div>
+    <div id="chatbot-messages">
+      <div class="msg bot">Olá! Sou o assistente virtual da Contabilidade GÊ ALVES. Como posso ajudar com contabilidade
+        ou com nosso site hoje?</div>
+    </div>
+    <div class="chatbot-input-area">
+      <input type="text" id="chatbot-input" placeholder="Digite sua dúvida..." />
+      <button id="chatbot-send" type="button">Enviar</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <script src="assets/js/chatbot.js"></script>
+  <script src="assets/js/servicos.js"></script>
+</body>
+
+</html>

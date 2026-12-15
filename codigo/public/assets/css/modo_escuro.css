@@ -1,0 +1,132 @@
+/* ===== VARIÁVEIS ===== */
+[data-theme="dark"] {
+  --bg-primary: #12100e;
+  --bg-card: #1e1a17;
+  --bg-input: #2a2420;
+  --text-main: #f0eae1;
+  --text-muted: #b8ada0;
+  --border-color: #3d3128;
+  color-scheme: dark; /* scrollbars e controles nativos escuros */
+}
+
+/* ===== BASE ===== */
+[data-theme="dark"] body,
+[data-theme="dark"] main {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-main) !important;
+}
+
+[data-theme="dark"] .site-header {
+  background-color: var(--bg-primary) !important;
+  border-color: var(--border-color) !important;
+}
+[data-theme="dark"] .site-header__fallback a { color: var(--text-main) !important; }
+
+/* ===== TEXTOS ===== */
+[data-theme="dark"] .title,
+[data-theme="dark"] .section-heading,
+[data-theme="dark"] .text-dark-green,
+[data-theme="dark"] .title-wf,
+[data-theme="dark"] .card-title,
+[data-theme="dark"] h1, [data-theme="dark"] h2,
+[data-theme="dark"] h3, [data-theme="dark"] h4,
+[data-theme="dark"] h5, [data-theme="dark"] label,
+[data-theme="dark"] .text-dark {
+  color: var(--text-main) !important;
+}
+
+[data-theme="dark"] .text-secondary,
+[data-theme="dark"] .text-muted,
+[data-theme="dark"] .text-wf,
+[data-theme="dark"] .subtitle,
+[data-theme="dark"] .card-text,
+[data-theme="dark"] .about-text,
+[data-theme="dark"] .form-text {
+  color: var(--text-muted) !important;
+}
+
+/* ícones do "Como Funciona" (tinham cor inline) */
+[data-theme="dark"] .bi-person-check,
+[data-theme="dark"] .bi-file-earmark-minus,
+[data-theme="dark"] .bi-graph-up-arrow {
+  color: var(--text-main) !important;
+}
+
+/* ===== CARDS E BLOCOS ===== */
+[data-theme="dark"] .card,
+[data-theme="dark"] .form-card,
+[data-theme="dark"] .map-card,
+[data-theme="dark"] .navbar,
+[data-theme="dark"] .info-card,
+[data-theme="dark"] .differential-card,
+[data-theme="dark"] .icon-box {
+  background-color: var(--bg-card) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .vertical-divider { background-color: var(--border-color) !important; }
+[data-theme="dark"] .profile-img { border: 1px solid var(--border-color); }
+
+/* ===== FORMULÁRIO ===== */
+[data-theme="dark"] .form-control,
+[data-theme="dark"] .form-select,
+[data-theme="dark"] .custom-input {
+  background-color: var(--bg-input) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
+}
+[data-theme="dark"] .custom-input::placeholder { color: var(--text-muted) !important; }
+
+/* ===== ACCORDION (FAQ) ===== */
+[data-theme="dark"] .custom-accordion .accordion-item {
+  background-color: var(--bg-card) !important;
+  border-color: var(--border-color) !important;
+}
+[data-theme="dark"] .custom-accordion .accordion-button {
+  background-color: var(--bg-card) !important;
+  color: var(--text-main) !important;
+}
+[data-theme="dark"] .custom-accordion .accordion-button:not(.collapsed) {
+  background-color: var(--bg-input) !important;
+}
+[data-theme="dark"] .custom-accordion .accordion-body {
+  background-color: var(--bg-card) !important;
+  color: var(--text-main) !important;
+}
+
+/* ===== OFFCANVAS E PAGINAÇÃO ===== */
+[data-theme="dark"] .offcanvas-body {
+  background-color: var(--bg-card) !important;
+  color: var(--text-main) !important;
+}
+[data-theme="dark"] .pagination .page-link {
+  background-color: var(--bg-card);
+  color: var(--text-main);
+  border-color: var(--border-color);
+}
+
+/* ===== NOTÍCIAS (nomes presumidos) ===== */
+[data-theme="dark"] .noticias-lista li {
+  background-color: var(--bg-card) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-main) !important;
+}
+
+/* ===== CHATBOT (nomes presumidos) ===== */
+[data-theme="dark"] #chatbot-box,
+[data-theme="dark"] #chatbot-messages,
+[data-theme="dark"] .chatbot-input-area {
+  background-color: var(--bg-card) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
+}
+[data-theme="dark"] #chatbot-input {
+  background-color: var(--bg-input) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
+}
+[data-theme="dark"] .msg.bot {
+  background-color: var(--bg-input) !important;
+  color: var(--text-main) !important;
+}
