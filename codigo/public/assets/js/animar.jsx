@@ -1,25 +1,7 @@
-/*
-  animar.jsx — aplica o <AnimatedContent /> automaticamente nas páginas estáticas.
-  Salve em: assets/js/animar.jsx  (carregar DEPOIS de AnimatedContent.jsx)
 
-  Não precisa editar o HTML. O script escolhe sozinho:
-    - títulos de seção (bloco que contém .title-bar)
-    - subtítulos, grades (.row), cards, acordeão, paginação, botões soltos,
-      "Como Funciona", rodapé, cartão do formulário, carrossel de avaliações...
-
-  NÃO anima (para não quebrar nada): header/menu/modo escuro, o título com efeito
-  (#titulo), o offcanvas e o conteúdo interno do formulário.
-
-  Extras opcionais no HTML:
-    data-animated                 -> força animar um elemento
-    data-no-animate               -> impede animar o elemento (e o que está dentro)
-    data-distance="60" data-direction="horizontal" data-duration="1"
-    data-delay="0.2" data-stagger="0.15" data-blur="8" data-reverse
-*/
 (() => {
   const { flushSync } = ReactDOM;
 
-  // Configuração pedida
   const DEFAULTS = {
     distance: 100,
     direction: 'vertical',
@@ -30,7 +12,6 @@
     threshold: 0.1
   };
 
-  // Elementos recriados com a MESMA tag, classes e atributos (filhos animam em sequência)
   const RECREATE = [
     'main section > p',
     'main section > button',
@@ -45,10 +26,8 @@
     '.cta-swarm > .d-flex'
   ];
 
-  // Elementos que ficam intactos (mesmo nó, com listeners) e só ganham uma "casca" animada
   const WRAP = ['.form-card', '.reviews-swiper'];
 
-  // Tags que nunca devem ter os filhos animados em sequência (o texto ficaria de fora)
   const LEAF = /^(P|H[1-6]|BUTTON|A|SPAN|LI|SMALL|LABEL)$/;
 
   const ATTR_MAP = {
@@ -102,7 +81,6 @@
     return Array.from(host.childNodes).some((n) => n.nodeType === 3 && n.textContent.trim());
   }
 
-  // Renderiza síncrono e tira o contêiner temporário (mantém seletores "pai > filho" do CSS)
   function renderInPlace(host, element) {
     const mp = document.createElement('div');
     host.parentNode.insertBefore(mp, host);
@@ -127,7 +105,6 @@
     if (el) mp.replaceWith(el);
   }
 
-  // Move o nó ORIGINAL para dentro da casca animada (listeners e Swiper continuam funcionando)
   function Adopt({ node }) {
     const ref = React.useRef(null);
     React.useLayoutEffect(() => {
@@ -142,7 +119,6 @@
         <Adopt node={node} />
       </AnimatedContent>
     );
-    // o nó é movido para dentro do wrapper no layout effect
     const mp = renderInPlace(node, element);
     const el = mp.firstElementChild;
     if (el) mp.replaceWith(el);
@@ -155,15 +131,14 @@
   function init() {
     const candidates = new Set();
 
-    // Títulos de seção (bloco do h2 + barra verde)
     document.querySelectorAll('.title-bar').forEach((bar) => bar.parentElement && candidates.add(bar.parentElement));
-    // Marcados manualmente
+    
     document.querySelectorAll('[data-animated]').forEach((el) => candidates.add(el));
-    // Lista automática
+    
     RECREATE.forEach((sel) => document.querySelectorAll(sel).forEach((el) => candidates.add(el)));
 
     const safe = Array.from(candidates).filter((el) => !isUnsafe(el));
-    // só o mais externo de cada árvore (recriar o pai já recria os filhos)
+    
     const hosts = safe.filter((el) => !safe.some((o) => o !== el && o.contains(el)));
 
     const wraps = [];

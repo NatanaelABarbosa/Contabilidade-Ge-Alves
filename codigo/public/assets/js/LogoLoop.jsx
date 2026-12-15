@@ -1,9 +1,4 @@
-/*
-  LogoLoop (React Bits, JS-CSS) — versão para CDN / Babel standalone.
-  Usa o global React. Precisa de assets/css/LogoLoop.css.
-  Fonte original: https://reactbits.dev/r/LogoLoop-JS-CSS.json
-  Salve em: assets/js/LogoLoop.jsx
-*/
+
 (() => {
 const { memo, useEffect, useLayoutEffect, useMemo, useRef, useState } = React;
 
@@ -1099,6 +1094,5 @@ const LogoLoop = memo(
 
 LogoLoop.displayName = 'LogoLoop';
 
-// Disponibiliza para os outros scripts (CDN, sem import/export)
 window.LogoLoop = LogoLoop;
 })();

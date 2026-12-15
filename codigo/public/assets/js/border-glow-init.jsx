@@ -6,7 +6,6 @@
     green: { glowColor: '142 70 38', colors: ['#22c55e', '#16a34a', '#4ade80'] },
   };
 
-  // mesma configuração que você passou para o <BorderGlow />
   const OPTS = { edgeSensitivity: 30, glowRadius: 40, glowIntensity: 1.0, coneSpread: 25, fillOpacity: 0.5 };
 
   const cards = [];
@@ -18,7 +17,7 @@
     return { r: p[0], g: p[1], b: p[2], a: p.length > 3 ? p[3] : 1 };
   }
 
-  // cor "real" atrás do card (sobe pelos pais quando o fundo é transparente)
+  
   function effectiveBg(el) {
     for (let n = el; n; n = n.parentElement) {
       const c = parseRGBA(getComputedStyle(n).backgroundColor);
@@ -29,7 +28,7 @@
 
   const isLight = (c) => c.r * 0.2126 + c.g * 0.7152 + c.b * 0.0722 > 180;
 
-  // em fundo claro o brilho "plus-lighter" some, então troca o blend (e acompanha o modo escuro)
+  
   function syncTone() {
     cards.forEach((el) => el.classList.toggle('bg-light', isLight(effectiveBg(el))));
   }
@@ -80,7 +79,7 @@
 
     const mo = new MutationObserver(() => {
       requestAnimationFrame(syncTone);
-      setTimeout(syncTone, 400); // depois da transição do modo escuro
+      setTimeout(syncTone, 400); 
     });
     mo.observe(document.documentElement, { attributes: true });
     mo.observe(document.body, { attributes: true });

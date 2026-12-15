@@ -1,12 +1,3 @@
-/*
-  SwarmCursor (React Bits) - versão adaptada para uso via CDN (sem npm).
-
-  - Sem "import" / "export default" (React vem do <script> no index.html).
-  - Tudo fica dentro de uma função anônima (IIFE) para não conflitar com os
-    nomes do stroke.jsx, que também é carregado na mesma página.
-  - No final do arquivo, o componente é montado na <section id="cta-swarm">,
-    mantendo o HTML original da seção (os botões e links continuam os mesmos).
-*/
 
 (() => {
 
@@ -953,21 +944,20 @@ const SwarmCursor = ({
   );
 };
 
-/* ---------- Uso: monta o enxame na <section id="cta-swarm"> ---------- */
 
-// Cores do enxame. Um verde médio e um vermelho aparecem bem no tema claro e no escuro.
-// accentColor é a cor das partículas rápidas e do efeito de clique.
+
+
 const COR_ENXAME = '#16A37F';
 const COR_DESTAQUE = '#E5484D';
 
-// Celular: menos partículas (mais leve para a bateria) e clique mais suave.
+
 const CONSULTA_CELULAR = '(max-width: 767.98px)';
 
 const CONFIG_COMPUTADOR = { count: 800, size: 2.6, spread: 90, swirl: 0.6, clickEffect: 'burst' };
 const CONFIG_CELULAR = { count: 350, size: 2.2, spread: 55, swirl: 0.6, clickEffect: 'pulse' };
 
-// Leva o HTML original da seção (títulos, botões, links) para dentro do enxame,
-// sem recriar nada: os elementos são os mesmos, só trocam de lugar.
+
+
 const ConteudoOriginal = ({ fragmento }) => {
   const ref = useRef(null);
 
@@ -1009,7 +999,7 @@ const SecaoComEnxame = ({ fragmento }) => {
 const secao = document.getElementById('cta-swarm');
 
 if (secao) {
-  // guarda o conteúdo atual da seção antes de o React assumir o elemento
+  
   const fragmento = document.createDocumentFragment();
   while (secao.firstChild) fragmento.appendChild(secao.firstChild);
 

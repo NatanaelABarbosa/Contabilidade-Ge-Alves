@@ -16,7 +16,7 @@
   border-radius: 10px;
   background: rgba(127, 127, 127, 0.06);
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-  opacity: 0; /* escondido até entrar na tela */
+  opacity: 0; 
 }
 
 .noticia--visivel {
@@ -88,7 +88,6 @@
   transform: translate(2px, -2px);
 }
 
-/* carregando */
 .noticia--carregando {
   padding: 1.1rem 1.15rem;
   display: flex;
@@ -110,7 +109,6 @@
   width: 35%;
 }
 
-/* erro */
 .noticia--erro {
   padding: 1rem 1.15rem;
   border-left-color: #b3261e;

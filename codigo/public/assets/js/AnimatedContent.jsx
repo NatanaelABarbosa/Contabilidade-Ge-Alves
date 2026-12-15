@@ -1,9 +1,4 @@
-/*
-  AnimatedContent (React Bits, JS-CSS) — versão para CDN / Babel standalone.
-  Usa os globais React, gsap e ScrollTrigger (carregados no <head>).
-  Fonte original: https://reactbits.dev/r/AnimatedContent-JS-CSS.json
-  Salve em: assets/js/AnimatedContent.jsx
-*/
+
 (() => {
   const { useEffect, useLayoutEffect, useRef } = React;
 
@@ -195,6 +190,5 @@
     );
   };
 
-  // Disponibiliza para os outros scripts (CDN, sem import/export)
   window.AnimatedContent = AnimatedContent;
 })();

@@ -1,7 +1,4 @@
-// assets/js/servicos.js
-// Busca os serviços em /api/servicos (que lê codigo/db/db.json no servidor),
-// cria os cards em [data-servicos], os offcanvas de detalhes e a lista do rodapé,
-// e avisa (evento "servicos:prontos") quando terminar.
+
 (() => {
     const WHATSAPP = '5531975159404';
     const URL_DB = '/api/servicos';
@@ -22,7 +19,7 @@
       ]);
     }
   
-    // Dúvidas frequentes: cada item tem { pergunta, resposta }
+    
     function blocoFaq(itens) {
       const lista = el(
         'div',
@@ -41,8 +38,8 @@
       ]);
     }
   
-    // Select de contatos.html: uma opção por serviço (só o nome).
-    // Mantém a primeira opção ("Selecione um") e pré-seleciona o serviço de ?servico=...
+    
+    
     function preencherSelect(select, servicos) {
       const placeholder = select.querySelector('option[value=""]');
       const opcoes = servicos.map((s) => el('option', { texto: s.titulo, attrs: { value: s.titulo } }));
@@ -52,7 +49,7 @@
       if (pedido && servicos.some((s) => s.titulo === pedido)) select.value = pedido;
     }
 
-    // Botões do offcanvas: Solicitar pelo site (contatos.html) OU agendar por WhatsApp
+    
     function criarAcoes(s) {
       const msg = encodeURIComponent(`Olá! Gostaria de agendar o serviço: ${s.titulo}`);
       return el('div', { classe: 'offcanvas-acoes' }, [
@@ -76,7 +73,7 @@
       ]);
     }
   
-    // Painel lateral (offcanvas) com os detalhes de um serviço
+    
     function criarOffcanvas(s) {
       const idPainel = `detalhes-${s.id}`;
       const idTitulo = `${idPainel}-titulo`;
@@ -104,7 +101,7 @@
       );
     }
   
-    // Card: só o botão "Ver detalhes", que abre o offcanvas
+    
     function criarCard(s) {
       const botaoDetalhes = el(
         'button',
@@ -120,7 +117,7 @@
         [el('span', { texto: 'Ver detalhes' }), el('i', { classe: 'bi bi-arrow-right' })]
       );
   
-      // Cada card é filho direto de [data-servicos]: é isso que a paginação conta
+      
       return el('div', { classe: 'col-12 col-md-6 col-lg-4' }, [
         el('article', { classe: 'card servico-card shadow-sm rounded-4 h-100' }, [
           el('div', { classe: 'card-body d-flex flex-column gap-3 p-4' }, [
@@ -154,7 +151,7 @@
         }
   
         if (lista) {
-          // Os offcanvas ficam fora da grade (direto no body), assim a paginação não os afeta
+          
           let area = document.querySelector('[data-servicos-offcanvas]');
           if (!area) {
             area = el('div', { attrs: { 'data-servicos-offcanvas': '' } });

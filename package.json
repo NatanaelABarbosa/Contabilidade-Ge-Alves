@@ -12,7 +12,6 @@
   "author": "Ciência da Computação - PUC Minas",
   "license": "ISC",
   "dependencies": {
-    "@google/genai": "^2.32.0",
     "cors": "^2.8.6",
     "dotenv": "^16.6.1",
     "express": "^4.17.1",

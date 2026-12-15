@@ -1,9 +1,8 @@
 :root {
-  --primary-green: #0d4b3e; /* Cor da borda e detalhes verdes */
-  --accent-green: #00a86b;  /* Cor verde destaque do nome "Gê" */
+  --primary-green: #0d4b3e; 
+  --accent-green: #00a86b; 
 }
 
-/* Títulos sublinhado verde */
 .section-heading {
   font-weight: 800;
   font-size: 2.2rem;
@@ -19,12 +18,10 @@
   border-radius: 4px;
 }
 
-/* Cor de destaque */
 .text-accent {
   color: var(--accent-green);
 }
 
-/* img perfil */
 .profile-img-wrapper {
   max-width: 250px;
 }
@@ -35,7 +32,6 @@
   object-fit: cover;
 }
 
-/* div verde  na seção Sobre Mim */
 .vertical-divider {
   width: 5px;
   height: 180px;
@@ -43,7 +39,6 @@
   border-radius: 4px;
 }
 
-/* Card de info e diferenciais com borda verde */
 .info-card,
 .differential-card {
   border: 2px solid var(--primary-green);
@@ -56,7 +51,6 @@
   line-height: 1.6;
 }
 
-/* Transição nos ícones de redes sociais ao passar o mouse */
 .social-icons a i {
   transition: transform 0.2s ease, color 0.2s ease;
 }

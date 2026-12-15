@@ -1,9 +1,4 @@
-/*
- * PillNav (React Bits) — adaptado para o seu projeto sem bundler.
- * Mudanças em relação ao original: removidos 'use client', import do React,
- * import do CSS (agora via <link> no HTML) e o `export default`
- * (o componente fica disponível em window.PillNav).
- */
+
 (function () {
   const { useEffect, useId, useLayoutEffect, useRef, useState } = React;
 

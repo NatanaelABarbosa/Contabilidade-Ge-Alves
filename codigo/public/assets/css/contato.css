@@ -18,7 +18,7 @@ body {
   background-color: #ffffff;
 }
 
-/* titulo */
+
 .section-heading {
   color: #111111;
   font-size: 2rem;
@@ -51,14 +51,14 @@ body {
   box-shadow: 0 0 0 0.25rem rgba(13, 75, 62, 0.15) !important;
 }
 
-/* Botão Vermelho solicitar Servico */
+
 .btn-danger-custom {
   background-color: var(--wine-red) !important;
   color: #ffffff !important;
   border: none !important;
   border-radius: 12px !important;
   font-weight: 600;
-  padding: 0.8rem 1rem !important; /* Corrige a altura do botão */
+  padding: 0.8rem 1rem !important;
   transition: background-color 0.2s ease;
 }
 
@@ -67,14 +67,14 @@ body {
   color: #ffffff !important;
 }
 
-/* Botão agendar por whatsApp) */
+
 .btn-whatsapp-custom {
   background-color: var(--whatsapp-green) !important;
   color: #ffffff !important;
   border: none !important;
   border-radius: 12px !important;
   font-weight: 600;
-  padding: 0.8rem 1rem !important; /* Corrige a altura do botão */
+  padding: 0.8rem 1rem !important;
   transition: background-color 0.2s ease;
 }
 
@@ -83,7 +83,7 @@ body {
   color: #ffffff !important;
 }
 
-/* caixa do maps */
+
 .map-container {
   border: 1px solid #e0e0e0 !important;
   border-radius: 12px;

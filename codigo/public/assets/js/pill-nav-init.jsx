@@ -1,10 +1,4 @@
-/*
- * Monta o <PillNav /> dentro de #pill-nav-root.
- * - Mantém a mesma logo e os 5 links do header anterior.
- * - Marca automaticamente o link da página atual (funciona em todas as páginas).
- * - Segue o modo claro/escuro do seu botão #themeToggle.
- * - Usa a cor do seu botão vermelho (.btn-red) como destaque.
- */
+
 (function () {
   const { useState, useEffect } = React;
 
@@ -16,7 +10,7 @@
     { label: 'FAQ', href: 'faq.html' }
   ];
 
-  const LOGO = 'assets/images/logo.png'; // mesma imagem do header antigo
+  const LOGO = 'assets/images/logo.png'; 
   const FALLBACK_ACCENT = '#c62828';
 
   const strip = value => value.replace(/\.html$/, '');
@@ -27,7 +21,7 @@
     return hit ? hit.href : 'index.html';
   };
 
-  // Lê a cor real do botão vermelho do site para o destaque combinar.
+  
   const readAccent = () => {
     const probe = document.createElement('a');
     probe.className = 'btn btn-red';
@@ -54,7 +48,7 @@
       };
       const toggle = document.getElementById('themeToggle');
       toggle?.addEventListener('change', update);
-      // Se o seu script de tema só marcar o checkbox depois, ou mudar classes no <html>/<body>
+      
       const observer = new MutationObserver(update);
       [document.documentElement, document.body].forEach(el =>
         observer.observe(el, { attributes: true, attributeFilter: ['class', 'data-theme', 'data-bs-theme'] })

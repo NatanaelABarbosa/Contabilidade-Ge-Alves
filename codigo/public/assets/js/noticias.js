@@ -1,9 +1,7 @@
 (() => {
-    // ---------- Ajustes ----------
     const QUANTIDADE = 5;
     const CONSULTA = 'contabilidade OR "reforma tributária" OR "Receita Federal" OR "imposto de renda" when:7d';
     const CACHE_MINUTOS = 30;
-    // -----------------------------
 
     const CACHE_KEY = 'noticias_contabeis_v1';
     const FEED =
@@ -14,7 +12,6 @@
     const lista = document.getElementById('noticias-lista');
     if (!lista) return;
 
-    // ---------- utilidades ----------
     async function buscar(url, ms = 8000) {
         const ctrl = new AbortController();
         const t = setTimeout(() => ctrl.abort(), ms);
@@ -29,12 +26,10 @@
 
     function lerData(s) {
         if (!s) return null;
-        // rss2json devolve "2026-10-29 14:22:00" (UTC); RSS puro devolve formato RFC 822
         const d = /^\d{4}-\d{2}-\d{2} \d/.test(s) ? new Date(s.replace(' ', 'T') + 'Z') : new Date(s);
         return isNaN(d) ? null : d;
     }
 
-    // Google Notícias manda "Título - Veículo": separa as duas partes
     function normalizar(it) {
         let titulo = (it.title || '').trim();
         let fonte = (it.source || '').trim();
@@ -65,7 +60,6 @@
             .slice(0, QUANTIDADE);
     }
 
-    // ---------- fontes de dados ----------
     async function viaRss2Json() {
         const r = await buscar('https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(FEED));
         const j = await r.json();
@@ -85,7 +79,6 @@
         }));
     }
 
-    // ---------- cache ----------
     function lerCache() {
         try {
             return JSON.parse(localStorage.getItem(CACHE_KEY) || 'null');
@@ -99,7 +92,6 @@
         } catch (e) { }
     }
 
-    // ---------- tela ----------
     const rtf = new Intl.RelativeTimeFormat('pt-BR', { numeric: 'auto' });
     function quando(iso) {
         if (!iso) return '';
@@ -115,7 +107,7 @@
     function el(tag, classe, texto) {
         const e = document.createElement(tag);
         if (classe) e.className = classe;
-        if (texto) e.textContent = texto; // textContent: nada vindo da API vira HTML
+        if (texto) e.textContent = texto;
         return e;
     }
 
@@ -187,7 +179,6 @@
         }, { threshold: 0.15 });
         obs.observe(lista);
     }
-    // ---------- fluxo ----------
     async function iniciar() {
         const cache = lerCache();
         const fresco = cache && Date.now() - cache.t < CACHE_MINUTOS * 60000 && cache.itens?.length;
@@ -213,7 +204,7 @@
             desenhar(itens);
             credito();
         } else if (cache?.itens?.length) {
-            desenhar(cache.itens); // melhor mostrar antigas do que nada
+            desenhar(cache.itens); 
             credito();
         } else {
             erro();

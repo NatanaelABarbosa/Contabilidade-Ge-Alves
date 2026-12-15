@@ -1,14 +1,6 @@
-/*
-  social-loop.jsx — troca os ícones de redes sociais (.social-icons) por um <LogoLoop /> lento.
-  Salve em: assets/js/social-loop.jsx
-  Carregar DEPOIS de LogoLoop.jsx e de animar.jsx.
 
-  Lê os links que já estão no HTML (href, aria-label e o ícone bi-*),
-  então para trocar as redes basta editar o bloco .social-icons como antes.
-  Links com href="#" aparecem como ícone sem clique até você colocar a URL real.
-*/
 (() => {
-  // Cor ao passar o mouse (opcional). X fica sem cor própria para funcionar no modo escuro.
+  
   const HOVER_COLORS = {
     facebook: '#1877f2',
     instagram: '#e4405f',
@@ -25,7 +17,7 @@
 
       const logos = links.map((a) => {
         const icon = a.querySelector('i');
-        // tira text-dark e fs-* : cor herdada (funciona no modo escuro) e tamanho vem do logoHeight
+        
         const cls = (icon ? icon.className : '')
           .split(/\s+/)
           .filter((c) => c && c !== 'text-dark' && !/^fs-\d$/.test(c))
@@ -42,7 +34,7 @@
         };
       });
 
-      // O host deixa de ser flex: o LogoLoop ocupa a largura e centraliza
+      
       host.className = 'social-loop mt-3';
       host.style.maxWidth = '260px';
       host.style.margin = '1rem auto 0';

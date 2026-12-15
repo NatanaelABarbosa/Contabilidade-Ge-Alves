@@ -1,76 +1,67 @@
-/* fotos.css — fotos da Gê (index.html e sobre-mim.html)
-   Carregar DEPOIS dos outros CSS (style.css, modo_escuro.css...). */
-
-/* ---------- INDEX: foto ao lado do bloco "CONTABILIDADE GÊ ALVES" ---------- */
-.hero-com-foto {
-  padding-bottom: 0 !important;   /* a foto "apoia" na borda de baixo do banner */
-  overflow: hidden;
-}
-
-.hero-layout {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: clamp(1rem, 3vw, 3rem);
-  max-width: 1400px;
-  margin: 0 auto;
-}
-
-.hero-layout .primary-container {
-  flex: 1 1 0;
-  min-width: 0;
-  padding-bottom: 1rem;           /* compensa o padding-bottom zerado da section */
-}
 
 .hero-foto {
-  flex: 0 0 auto;
-  align-self: flex-end;
-  width: clamp(220px, 24vw, 340px);
-  line-height: 0;
+    flex: 0 0 auto;
+    align-self: flex-end;
+    width: clamp(240px, 30vw, 360px);
+    line-height: 0;
 }
 
 .hero-foto img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-@media (max-width: 991.98px) {
-  .hero-layout {
-    flex-direction: column;
-    gap: 0.5rem;
-  }
-  .hero-layout .primary-container {
-    flex: 0 0 auto;
+    display: block;
     width: 100%;
-  }
-  .hero-foto {
-    align-self: center;
-    width: min(260px, 62vw);
-  }
+    height: auto;
 }
 
-/* ---------- INDEX: foto no cartão "Contabilidade Para Todos" ---------- */
+@media (min-width: 577px) and (max-width: 991.98px) {
+    .hero-foto {
+        grid-column: 2;
+        grid-row: 1;
+        width: clamp(200px, 32vw, 260px);
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-foto {
+        align-self: center;
+        width: min(340px, 80vw);
+    }
+}
+
 .accountant-card {
-  padding-bottom: 0 !important;
+    padding: 0 !important;
+    overflow: hidden;
 }
 
 .accountant-card .accountant-photo {
-  display: block;
-  width: auto;
-  max-width: 100%;
-  height: auto;
-  max-height: 340px;
-  object-fit: contain;
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    object-fit: cover;
+    object-position: center top;
 }
 
-/* ---------- SOBRE MIM: rosto ---------- */
+@media (max-width: 991.98px) {
+    .accountant-card {
+        padding: 1rem 1rem 0 !important;
+    }
+
+    .accountant-card .accountant-photo {
+        width: auto;
+        max-width: 100%;
+        height: auto;
+        max-height: 360px;
+        object-fit: contain;
+    }
+}
+
 .profile-img {
-  object-fit: cover;
-  object-position: center top;
-  background: #dfe3e6;            /* fundo suave atrás do recorte (claro) */
+    object-fit: cover;
+    object-position: center top;
+    background: #dfe3e6;
 }
 
 [data-theme="dark"] .profile-img {
-  background: #59616a;            /* idem no modo escuro, para o cabelo escuro não sumir */
+    background: #59616a;
 }

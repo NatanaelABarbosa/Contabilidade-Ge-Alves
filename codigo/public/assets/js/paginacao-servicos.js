@@ -30,12 +30,12 @@
     const total = Math.max(1, Math.ceil(cards.length / POR_PAGINA));
     pagina = Math.min(Math.max(pagina, 1), total);
 
-    // esconde (só no celular, via CSS) os cards fora da página atual
+    
     cards.forEach((card, i) => {
       card.classList.toggle('servico-fora', Math.floor(i / POR_PAGINA) + 1 !== pagina);
     });
 
-    // mostra no máximo 3 números por vez, para caber na tela
+    
     let fim = Math.min(total, Math.max(1, pagina - 1) + 2);
     let ini = Math.max(1, fim - 2);
 
@@ -48,7 +48,7 @@
     ul.replaceChildren(...itens);
   }
 
-  // Delegação de eventos: continua funcionando mesmo que o animar.jsx recrie o nav
+  
   document.addEventListener('click', (e) => {
     const link = e.target.closest('[data-servicos-paginacao] [data-ir]');
     if (!link) return;
@@ -62,15 +62,15 @@
 
     render();
 
-    // se o topo da lista ficou acima da tela, volta para ele
+    
     const lista = document.querySelector('[data-servicos]');
     if (lista && lista.getBoundingClientRect().top < 0) {
       lista.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
   });
 
-  // ÚNICA LINHA ADICIONADA: os cards agora chegam depois (fetch do db.json),
-  // então o servicos.js avisa quando terminar de criá-los.
+  
+  
   document.addEventListener('servicos:prontos', () => { pagina = 1; render(); });
 
   render();

@@ -1,13 +1,4 @@
-/*
-  staggered-offcanvas.js
-  Efeito do StaggeredMenu (React Bits) no offcanvas do Bootstrap:
-    1) camadas coloridas entram da direita, uma após a outra
-    2) o painel entra por cima
-    3) o conteúdo aparece em cascata (sobe com leve rotação)
-    4) ao fechar, tudo sai de volta para a direita
-  Funciona para todo .offcanvas.offcanvas-end, inclusive os criados depois
-  pelo servicos.js (evento "servicos:prontos").
-*/
+
 (() => {
   const COLORS = ['#3FA796', '#1B6B5F'];
   const OFFSCREEN = 100;
@@ -27,7 +18,7 @@
     document.head.appendChild(style);
   }
 
-  // Se sobrou fundo escuro (backdrop) depois de fechar, remove e libera a rolagem
+  
   function limparResiduos() {
     setTimeout(() => {
       if (document.querySelector('.offcanvas.show, .offcanvas.showing')) return;
@@ -40,13 +31,13 @@
   }
 
   function iniciarPainel(panel) {
-    if (panel.dataset.smInit) return; // já iniciado
+    if (panel.dataset.smInit) return; 
     panel.dataset.smInit = '1';
 
     panel.classList.add('sm-staggered');
     const body = panel.querySelector('.offcanvas-body');
 
-    // Camadas coloridas (atrás do painel)
+    
     const container = document.createElement('div');
     container.className = 'sm-prelayers';
     container.setAttribute('aria-hidden', 'true');
@@ -63,7 +54,7 @@
     gsap.set(panel, { x: 0, y: 0 });
     gsap.set([panel, ...layers], { xPercent: OFFSCREEN });
 
-    // Tudo que deve entrar em cascata, na ordem em que aparece na tela
+    
     function collectItems() {
       const items = [];
       panel.querySelectorAll('.offcanvas-title, .btn-close').forEach((el) => items.push(el));
@@ -93,7 +84,7 @@
       if (body) body.style.overflowY = '';
     }
 
-    // ---------- ABRIR ----------
+    
     panel.addEventListener('show.bs.offcanvas', () => {
       closing = false;
       openTl?.kill();
@@ -140,7 +131,7 @@
       tl.play(0);
     });
 
-    // ---------- FECHAR ----------
+    
     panel.addEventListener('hide.bs.offcanvas', (e) => {
       if (allowHide || reduceMotion()) return;
       e.preventDefault();
@@ -184,6 +175,6 @@
   }
 
   document.addEventListener('DOMContentLoaded', iniciarTodos);
-  // offcanvas criados depois do fetch do db.json
+  
   document.addEventListener('servicos:prontos', iniciarTodos);
 })();

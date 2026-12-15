@@ -1,7 +1,4 @@
-// assets/js/faq.js
-// Monta o FAQ a partir das "duvidasFrequentes" de cada serviço no db.json
-// (via /api/servicos), preenche a lista de serviços do rodapé e anima os
-// títulos de cada grupo (sobem de baixo, como o resto do site).
+
 (() => {
     const URL_DB = '/api/servicos';
   
@@ -48,7 +45,6 @@
       ]);
     }
   
-    // ---------- Animação dos títulos (só os títulos, não as perguntas) ----------
     function animarTitulos() {
       const titulos = document.querySelectorAll('.faq-grupo__titulo');
       if (!titulos.length) return;
@@ -78,10 +74,9 @@
       ScrollTrigger.refresh();
     }
   
-    // O GSAP carrega com "defer", então pode ainda não existir quando o fetch termina
     function quandoGsapPronto(fn, tentativas = 0) {
       if (window.gsap && window.ScrollTrigger) return fn();
-      if (tentativas > 100) return; // ~10 s: desiste sem quebrar a página
+      if (tentativas > 100) return; 
       setTimeout(() => quandoGsapPronto(fn, tentativas + 1), 100);
     }
   

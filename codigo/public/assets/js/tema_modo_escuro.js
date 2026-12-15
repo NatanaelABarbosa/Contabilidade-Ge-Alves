@@ -4,11 +4,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function applyTheme(theme) {
     root.setAttribute('data-theme', theme);
-    root.setAttribute('data-bs-theme', theme); // faz o Bootstrap escurecer junto
+    root.setAttribute('data-bs-theme', theme);
     if (themeToggle) themeToggle.checked = theme === 'dark';
   }
 
-  // sincroniza o botão com o tema já aplicado pelo snippet do <head>
   applyTheme(root.getAttribute('data-theme') || 'light');
 
   if (themeToggle) {

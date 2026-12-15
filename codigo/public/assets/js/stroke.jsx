@@ -1,13 +1,4 @@
-/*
-  StrokeText (React Bits) - versão adaptada para uso via CDN (sem npm).
 
-  Dependências carregadas por <script> no index.html:
-    React, ReactDOM, Babel, GSAP e GSAP ScrollTrigger.
-  Por isso:
-    - não há "import" nem "export default";
-    - "gsap" e "ScrollTrigger" são variáveis globais (vêm dos <script>);
-    - o componente é desenhado no final do arquivo, dentro do <h1 id="titulo">.
-*/
 
 const { useId, useLayoutEffect, useMemo, useRef, useState, useEffect } = React;
 
@@ -433,11 +424,9 @@ const StrokeText = ({
   );
 };
 
-/* ---------- Uso: desenha o título dentro do <h1 id="titulo"> ---------- */
 
-// Em telas pequenas o título é dividido em duas linhas.
-// Assim cada linha ocupa a largura toda e as letras ficam bem maiores.
-const QUEBRA_ATE = 575.98; // px (celulares). Aumente para quebrar também em tablets.
+
+const QUEBRA_ATE = 575.98; 
 const CONSULTA_CELULAR = `(max-width: ${QUEBRA_ATE}px)`;
 
 const Titulo = () => {

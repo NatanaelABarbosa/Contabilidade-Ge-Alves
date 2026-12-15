@@ -71,12 +71,65 @@ body {
     width: 50%;
 }
 
+/* ---------- HERO LAYOUT ---------- */
+.hero-com-foto {
+    background-color: #444444;
+    padding-bottom: 0 !important;
+    overflow: hidden;
+}
+
+.hero-layout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(1rem, 2.5vw, 3rem);
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
 .primary-container {
-    width: 70%;
+    width: 60%;
+}
+
+.hero-layout .primary-container {
+    flex: 1 1 0;
+    min-width: 0;
+    padding-bottom: 1rem;
 }
 
 .workflow {
     flex-direction: row;
+    width: 100%;
+}
+
+.workflow-item {
+    width: 33.33%;
+    min-width: 200px;
+}
+
+.workflow-item i {
+    display: block;
+    color: #FFFFFF;
+    font-size: 5rem;
+    line-height: 1.1;
+    margin-bottom: 0.35rem;
+}
+
+.workflow-item h4 {
+    color: #FFFFFF;
+}
+
+.workflow-item p {
+    color: #DDDDDD;
+}
+
+.hero-layout .btn-green i,
+.hero-layout .btn-red i {
+    font-size: 1.25em;
+}
+
+.hero-layout .btn-green i {
+    color: #E0E0E0;
 }
 
 .btn-green {
@@ -128,15 +181,15 @@ body {
 .container-cards {
     display: grid;
     width: 80%;
-    grid-template-columns: repeat(3, calc(33% - 1em));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     grid-template-rows: auto;
-    row-gap: 1rem;
-    column-gap: 1rem;
+    gap: 1rem;
 }
 
 .accountant-card {
     grid-row: span 4;
     grid-column: 3;
+    padding-bottom: 0 !important;
 }
 
 .default-card {
@@ -156,6 +209,8 @@ body {
 
 .card-p {
     font-size: 1.25rem;
+    overflow-wrap: break-word;
+    word-break: normal;
 }
 
 .text-justify {
@@ -166,6 +221,7 @@ body {
     color: #008060;
 }
 
+/* ---------- ACCORDION ---------- */
 .custom-accordion .accordion-button {
     background-color: rgb(0, 128, 96, 0.125);
     color: #333;
@@ -250,11 +306,11 @@ body {
     color: #008060;
 }
 
-
 [data-servicos] {
     scroll-margin-top: 90px;
 }
 
+/* ---------- TEMA ESCURO (TOGGLE) ---------- */
 .theme-toggle-wrapper {
     position: relative;
     flex-shrink: 0;
@@ -340,7 +396,84 @@ body {
     outline: 3px solid #089F75;
     outline-offset: 3px;
 }
-@media screen and (max-width: 991px) {
+
+@media (max-width: 1199.98px) {
+    .container-cards {
+        width: 92%;
+    }
+}
+
+@media (min-width: 577px) and (max-width: 991.98px) {
+    .subtitle {
+        width: 75%;
+    }
+
+    .hero-layout {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-items: end;
+        gap: 1rem;
+    }
+
+    .hero-layout .primary-container {
+        display: contents !important;
+    }
+
+    .hero-layout .title {
+        grid-column: 1;
+        grid-row: 1;
+        align-self: center;
+    }
+
+    .hero-layout .workflow {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        margin-top: 1rem;
+    }
+
+    .hero-layout .mb-4 {
+        grid-column: 1 / -1;
+        grid-row: 3;
+    }
+
+    .hero-layout .primary-container > div:last-child {
+        grid-column: 1 / -1;
+        grid-row: 4;
+        text-align: center;
+        padding-bottom: 1rem;
+    }
+
+    .workflow-item {
+        min-width: 0;
+    }
+
+    .workflow-item i {
+        font-size: 3.5rem;
+    }
+
+    .container-cards {
+        width: 92%;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .default-card {
+        grid-row: auto;
+        grid-column: auto;
+    }
+
+    .accountant-card {
+        grid-row: auto;
+        grid-column: 1 / -1;
+    }
+
+    .card-p {
+        font-size: 1.05rem;
+        margin-left: 1rem !important;
+        margin-right: 1rem !important;
+        text-align: left;
+    }
+}
+@media screen and (max-width: 576px) {
     .subtitle {
         width: 85%;
     }
@@ -357,28 +490,66 @@ body {
         font-size: 1rem;
     }
 
-    .primary-container {
+    .hero-layout {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .primary-container,
+    .hero-layout .primary-container {
+        flex: 0 0 auto;
         width: 100%;
     }
 
+    .workflow {
+        flex-direction: column;
+        gap: 1.25rem;
+        margin: 1rem 0;
+    }
+
+    .workflow-item {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .workflow-item i {
+        font-size: 6.5rem;
+    }
+
+    .workflow-item h4 {
+        font-size: 1.35rem;
+    }
+
+    .workflow-item p {
+        font-size: 1rem;
+        max-width: 240px;
+        margin: 0 auto;
+    }
+
+    .container-cards {
+        width: 92%;
+        grid-template-columns: 1fr;
+    }
+
     .default-card {
-        grid-row: span 1;
-        grid-column: span 4;
+        grid-row: auto;
+        grid-column: 1;
     }
 
     .accountant-card {
-        grid-row: 5 / 7;
-        grid-column: span 4;
+        grid-row: auto;
+        grid-column: 1;
     }
 
     .bottom-card {
         display: none;
     }
-}
 
-@media screen and (max-width: 600px) {
-    .workflow {
-        flex-direction: column;
+    .card-p {
+        font-size: 1.05rem;
+        margin-left: 1rem !important;
+        margin-right: 1rem !important;
+        text-align: left;
     }
 
     .title-wf {
